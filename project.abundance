@@ -38,16 +38,16 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.2,
+      "x": 0.0217,
+      "y": 0.1316,
       "uniqueID": 1726787881968,
       "name": "Wood Thickness",
       "options": []
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.5,
-      "y": 0.2,
+      "x": 0.3933,
+      "y": 0.1814,
       "uniqueID": 1726852191202,
       "name": "Propane-Tank",
       "topLevel": false,
@@ -184,9 +184,18 @@
               "ioValue": "__GEOMETRY_INPUT__"
             },
             {
+              "name": "Made By",
+              "ioValue": "Buy",
+              "currentEquation": "Buy"
+            },
+            {
               "name": "Item Name",
               "ioValue": "New Item",
               "currentEquation": "New Item"
+            },
+            {
+              "name": "Material",
+              "ioValue": ""
             },
             {
               "name": "Number Needed",
@@ -199,6 +208,10 @@
             {
               "name": "Source Link",
               "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
             }
           ],
           "BOMitem": {
@@ -375,8 +388,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2,
-      "y": 0.5,
+      "x": 0.1995,
+      "y": 0.4758,
       "uniqueID": 1727736219741,
       "name": "Top",
       "ioValues": [
@@ -405,8 +418,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0217,
+          "y": 0.1316,
           "uniqueID": 1727736220243,
           "name": "Wood Thickness",
           "options": []
@@ -458,8 +471,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0217,
+          "y": 0.2106,
           "uniqueID": 1727737695537,
           "name": "Ring Diameter",
           "options": []
@@ -589,8 +602,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.2,
+      "x": 0.0217,
+      "y": 0.2106,
       "uniqueID": 1727737717536,
       "name": "Ring Diameter",
       "options": []
@@ -623,16 +636,16 @@
       "allAtoms": [
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0217,
+          "y": 0.1316,
           "uniqueID": 1727737741355,
           "name": "Ring Diameter",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0217,
+          "y": 0.2106,
           "uniqueID": 1727737741398,
           "name": "Wood Thickness",
           "options": []
@@ -651,8 +664,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.3,
+          "x": 0.0217,
+          "y": 0.2896,
           "uniqueID": 1727737796552,
           "name": "Slat Thickness",
           "options": []
@@ -681,16 +694,16 @@
           "allAtoms": [
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0217,
+              "y": 0.1316,
               "uniqueID": 1727737814292,
               "name": "Ring Diameter",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0217,
+              "y": 0.2106,
               "uniqueID": 1727737814423,
               "name": "Slat Thickness",
               "options": []
@@ -709,8 +722,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0217,
+              "y": 0.2896,
               "uniqueID": 1727737815152,
               "name": "Wood Thickness",
               "options": []
@@ -1293,14 +1306,14 @@
               "ap2ID": 1727737814431
             },
             {
-              "ap2Name": "geometry",
-              "ap1ID": 1727737984473,
-              "ap2ID": 1727738035773
-            },
-            {
               "ap2Name": "Shape 2",
               "ap1ID": 1727737984473,
               "ap2ID": 1727737972592
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": 1727737984473,
+              "ap2ID": 1727738035773
             },
             {
               "ap2Name": "Shape 3",
@@ -1323,14 +1336,14 @@
               "ap2ID": 1727737962562
             },
             {
-              "ap2Name": "Shape 3",
-              "ap1ID": 1731538046086,
-              "ap2ID": 1731537083391
-            },
-            {
               "ap2Name": "remove",
               "ap1ID": 1731537885515,
               "ap2ID": 1731537038570
+            },
+            {
+              "ap2Name": "Shape 3",
+              "ap1ID": 1731538046086,
+              "ap2ID": 1731537083391
             }
           ],
           "fileTypeVersion": 1
@@ -1363,8 +1376,8 @@
           "allAtoms": [
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0217,
+              "y": 0.1316,
               "uniqueID": 1727737824012,
               "name": "Ring Diameter",
               "options": []
@@ -1383,16 +1396,16 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0217,
+              "y": 0.2106,
               "uniqueID": 1727737824611,
               "name": "Wood Thickness",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0217,
+              "y": 0.2896,
               "uniqueID": 1727737824808,
               "name": "Slat Thickness",
               "options": []
@@ -1449,8 +1462,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.4,
+              "x": 0.0217,
+              "y": 0.3686,
               "uniqueID": 1727739123918,
               "name": "Height",
               "options": []
@@ -1540,8 +1553,8 @@
               "allAtoms": [
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0217,
+                  "y": 0.1316,
                   "uniqueID": 1727814825984,
                   "name": "Shape",
                   "options": []
@@ -1588,16 +1601,16 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0217,
+                  "y": 0.2106,
                   "uniqueID": 1727814826517,
                   "name": "Number",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.3,
+                  "x": 0.0217,
+                  "y": 0.2896,
                   "uniqueID": 1727814826665,
                   "name": "Angle",
                   "options": []
@@ -1638,11 +1651,11 @@
                     },
                     {
                       "name": "Number",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "ioValue": 8
                     },
                     {
                       "name": "Angle",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "ioValue": 45
                     }
                   ],
                   "interpreterVersion": 0,
@@ -1741,8 +1754,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0217,
+                  "y": 0.1316,
                   "uniqueID": 1732664139657,
                   "name": "Diameter",
                   "options": []
@@ -1816,111 +1829,19 @@
                     },
                     {
                       "name": "3D shape 1",
-                      "ioValue": {
-                        "geometry": "move-circle-1.5--25--12-0",
-                        "dimension": "2D",
-                        "tags": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "bom": []
-                      }
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "3D shape 2",
-                      "ioValue": {
-                        "geometry": "move-circle-1.5--25-12-0",
-                        "dimension": "2D",
-                        "tags": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "bom": []
-                      }
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "3D shape 3",
-                      "ioValue": {
-                        "geometry": "move-circle-1.5-25-12-0",
-                        "dimension": "2D",
-                        "tags": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "bom": []
-                      }
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "3D shape 4",
-                      "ioValue": {
-                        "geometry": "move-circle-1.5-25--12-0",
-                        "dimension": "2D",
-                        "tags": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "bom": []
-                      }
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "3D shape 5",
@@ -1934,8 +1855,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0217,
+                  "y": 0.2106,
                   "uniqueID": 1732664139796,
                   "name": "Height",
                   "options": []
@@ -2016,8 +1937,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.3,
+                  "x": 0.0217,
+                  "y": 0.2896,
                   "uniqueID": 1732664140227,
                   "name": "Width",
                   "options": []
@@ -2051,12 +1972,12 @@
                 {
                   "ap2Name": "xDist",
                   "ap1ID": 1732664139613,
-                  "ap2ID": 1732664140197
+                  "ap2ID": 1732664139685
                 },
                 {
                   "ap2Name": "xDist",
                   "ap1ID": 1732664139613,
-                  "ap2ID": 1732664139685
+                  "ap2ID": 1732664140197
                 },
                 {
                   "ap2Name": "diameter",
@@ -2071,17 +1992,17 @@
                 {
                   "ap2Name": "geometry",
                   "ap1ID": 1732664139710,
-                  "ap2ID": 1732664140197
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": 1732664139710,
                   "ap2ID": 1732664139685
                 },
                 {
                   "ap2Name": "geometry",
                   "ap1ID": 1732664139710,
                   "ap2ID": 1732664140162
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": 1732664139710,
+                  "ap2ID": 1732664140197
                 },
                 {
                   "ap2Name": "geometry",
@@ -2094,14 +2015,14 @@
                   "ap2ID": 1732664140017
                 },
                 {
-                  "ap2Name": "D",
-                  "ap1ID": 1732664139796,
-                  "ap2ID": 1732664139976
-                },
-                {
                   "ap2Name": "yDist",
                   "ap1ID": 1732664139796,
                   "ap2ID": 1732664139685
+                },
+                {
+                  "ap2Name": "D",
+                  "ap1ID": 1732664139796,
+                  "ap2ID": 1732664139976
                 },
                 {
                   "ap2Name": "yDist",
@@ -2136,12 +2057,12 @@
                 {
                   "ap2Name": "xDist",
                   "ap1ID": 1732664140227,
-                  "ap2ID": 1732664140498
+                  "ap2ID": 1732664140162
                 },
                 {
                   "ap2Name": "xDist",
                   "ap1ID": 1732664140227,
-                  "ap2ID": 1732664140162
+                  "ap2ID": 1732664140498
                 },
                 {
                   "ap2Name": "3D shape 4",
@@ -2359,19 +2280,29 @@
               "ap2ID": 1727739215748
             },
             {
-              "ap2Name": "geometry",
-              "ap1ID": 1727739170936,
-              "ap2ID": 1732664470182
-            },
-            {
               "ap2Name": "Shape",
               "ap1ID": 1727739170936,
               "ap2ID": 1727814826315
             },
             {
+              "ap2Name": "geometry",
+              "ap1ID": 1727739170936,
+              "ap2ID": 1732664470182
+            },
+            {
               "ap2Name": "Shape 4",
               "ap1ID": 1727739215748,
               "ap2ID": 1732664283207
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": 1727814826315,
+              "ap2ID": 1727737824513
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": 1732664139660,
+              "ap2ID": 1732664191020
             },
             {
               "ap2Name": "geometry",
@@ -2402,24 +2333,14 @@
               "ap2Name": "geometry",
               "ap1ID": 1732664470182,
               "ap2ID": 1732664499405
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": 1727814826315,
-              "ap2ID": 1727737824513
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": 1732664139660,
-              "ap2ID": 1732664191020
             }
           ],
           "fileTypeVersion": 1
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.4,
+          "x": 0.0217,
+          "y": 0.3686,
           "uniqueID": 1727738864781,
           "name": "Height",
           "options": []
@@ -2450,148 +2371,14 @@
             {
               "name": "Orientations",
               "ioValue": 12
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
             }
           ],
-          "placements": [
-            [
-              {
-                "translate": {
-                  "x": -282.6999816894531,
-                  "y": 9.100000381469727
-                },
-                "id": 0,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 445.10000608046875,
-                  "y": 487.10000614765625
-                },
-                "id": 4,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 487.09999845810546,
-                  "y": 213.50002485468752
-                },
-                "id": 2,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 9.09999845810546,
-                  "y": 941.300012640625
-                },
-                "id": 6,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 305.6325530464844,
-                  "y": -104.2478083642578
-                },
-                "id": 1,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 600.4478149453125,
-                  "y": 801.832559630664
-                },
-                "id": 3,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 539.6400541300782,
-                  "y": 1127.9536519679687
-                },
-                "id": 5,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": -194.76451114570312,
-                  "y": 1035.8848591554688
-                },
-                "id": 7,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 766.463248972461,
-                  "y": 1016.9934565226563
-                },
-                "id": 10,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 837.654075372461,
-                  "y": 1017.0684687226562
-                },
-                "id": 13,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 908.844901772461,
-                  "y": 1017.1434809226563
-                },
-                "id": 16,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 469.02147059453125,
-                  "y": 132.52818685612183
-                },
-                "id": 8,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 620.8493101945312,
-                  "y": 1036.120418056122
-                },
-                "id": 11,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 765.3085027945313,
-                  "y": 194.1040640561218
-                },
-                "id": 14,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 619.1562919439453,
-                  "y": 363.8106078980469
-                },
-                "id": 9,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 770.1190765439453,
-                  "y": 995.9226857980469
-                },
-                "id": 12,
-                "rotate": 0
-              },
-              {
-                "translate": {
-                  "x": 781.2816257439454,
-                  "y": 1276.0434621980469
-                },
-                "id": 15,
-                "rotate": 0
-              }
-            ]
-          ]
+          "placements": [],
+          "placementsVersion": 2
         },
         {
           "atomType": "Assembly",
@@ -2692,23 +2479,23 @@
       ],
       "allConnectors": [
         {
-          "ap2Name": "Wood Thickness",
-          "ap1ID": 1727737741398,
+          "ap2Name": "Ring Diameter",
+          "ap1ID": 1727737741355,
           "ap2ID": 1727737814391
         },
         {
-          "ap2Name": "Wood Thickness",
-          "ap1ID": 1727737741398,
+          "ap2Name": "Ring Diameter",
+          "ap1ID": 1727737741355,
           "ap2ID": 1727737823997
         },
         {
-          "ap2Name": "Ring Diameter",
-          "ap1ID": 1727737741355,
+          "ap2Name": "Wood Thickness",
+          "ap1ID": 1727737741398,
           "ap2ID": 1727737814391
         },
         {
-          "ap2Name": "Ring Diameter",
-          "ap1ID": 1727737741355,
+          "ap2Name": "Wood Thickness",
+          "ap1ID": 1727737741398,
           "ap2ID": 1727737823997
         },
         {
@@ -2720,6 +2507,16 @@
           "ap2Name": "Slat Thickness",
           "ap1ID": 1727737796552,
           "ap2ID": 1727737823997
+        },
+        {
+          "ap2Name": "Shape 3",
+          "ap1ID": 1727737814391,
+          "ap2ID": 1728507794095
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": 1727737823997,
+          "ap2ID": 1728507794095
         },
         {
           "ap2Name": "Height",
@@ -2735,16 +2532,6 @@
           "ap2Name": "retain",
           "ap1ID": 1728507794095,
           "ap2ID": "id-719"
-        },
-        {
-          "ap2Name": "Shape 3",
-          "ap1ID": 1727737814391,
-          "ap2ID": 1728507794095
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": 1727737823997,
-          "ap2ID": 1728507794095
         },
         {
           "ap2Name": "geometry",
@@ -2771,16 +2558,16 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.3,
+      "x": 0.0217,
+      "y": 0.2896,
       "uniqueID": 1727737766749,
       "name": "Slat Thickness",
       "options": []
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.4,
+      "x": 0.0217,
+      "y": 0.3686,
       "uniqueID": 1727738816005,
       "name": "Height",
       "options": []
@@ -2869,8 +2656,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.2,
-      "y": 0.8,
+      "x": 0.206,
+      "y": 0.8078,
       "uniqueID": 1732300612349,
       "name": "Fire-Pit-Ring",
       "topLevel": false,
@@ -2887,9 +2674,18 @@
               "ioValue": "__GEOMETRY_INPUT__"
             },
             {
+              "name": "Made By",
+              "ioValue": "Buy",
+              "currentEquation": "Buy"
+            },
+            {
               "name": "Item Name",
               "ioValue": "New Item",
               "currentEquation": "New Item"
+            },
+            {
+              "name": "Material",
+              "ioValue": ""
             },
             {
               "name": "Number Needed",
@@ -2902,6 +2698,10 @@
             {
               "name": "Source Link",
               "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
             }
           ],
           "BOMitem": {
@@ -3095,8 +2895,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0217,
+              "y": 0.1316,
               "uniqueID": 1727736722794,
               "name": "Shape",
               "options": []
@@ -3338,9 +3138,19 @@
           "ap2ID": 1732300612330
         },
         {
+          "ap2Name": "geometry",
+          "ap1ID": 1732300612485,
+          "ap2ID": 1732300612309
+        },
+        {
           "ap2Name": "Shape 2",
           "ap1ID": 1732300612579,
           "ap2ID": 1732300612383
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": 1732300612874,
+          "ap2ID": 1732300612166
         },
         {
           "ap2Name": "geometry",
@@ -3353,19 +3163,9 @@
           "ap2ID": 1732300612988
         },
         {
-          "ap2Name": "remove",
-          "ap1ID": 1732300612874,
-          "ap2ID": 1732300612166
-        },
-        {
           "ap2Name": "geometry",
           "ap1ID": 1732300612988,
           "ap2ID": 1732300612136
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": 1732300612485,
-          "ap2ID": 1732300612309
         }
       ],
       "parentRepo": {
@@ -3412,156 +3212,14 @@
         {
           "name": "Orientations",
           "ioValue": 12
+        },
+        {
+          "name": "Search Time (minutes)",
+          "ioValue": 2
         }
       ],
-      "placements": [
-        [
-          {
-            "translate": {
-              "x": 363.8999938964844,
-              "y": 475.1000061035156
-            },
-            "id": 22,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 458.76183320322264,
-              "y": 377.5618285753906
-            },
-            "id": 35,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 42.32677035612183,
-              "y": 1118.0733947054687
-            },
-            "id": 18,
-            "rotate": 270
-          },
-          {
-            "translate": {
-              "x": 475.09999845810546,
-              "y": 552.6734313546875
-            },
-            "id": 20,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 1109.389285571289,
-              "y": 871.7166741394531
-            },
-            "id": 19,
-            "rotate": 90
-          },
-          {
-            "translate": {
-              "x": 9.099998458105475,
-              "y": 1280.473419140625
-            },
-            "id": 24,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 286.11945705429684,
-              "y": 1077.7114330554687
-            },
-            "id": 25,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 399.329185559375,
-              "y": 961.2529228280273
-            },
-            "id": 23,
-            "rotate": 90
-          },
-          {
-            "translate": {
-              "x": 1137.9447553724608,
-              "y": 669.6238789226563
-            },
-            "id": 28,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 1258.0660569179686,
-              "y": 134.74725346210937
-            },
-            "id": 21,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 316.35733032265625,
-              "y": 844.8137930275391
-            },
-            "id": 34,
-            "rotate": 270
-          },
-          {
-            "translate": {
-              "x": 1000.7311475945312,
-              "y": 355.83890145612185
-            },
-            "id": 26,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 722.1709242275391,
-              "y": 340.2674723773438
-            },
-            "id": 31,
-            "rotate": 180
-          },
-          {
-            "translate": {
-              "x": 929.6737027561218,
-              "y": 364.86535640546873
-            },
-            "id": 29,
-            "rotate": 270
-          },
-          {
-            "translate": {
-              "x": 1024.1455410945312,
-              "y": 472.34952645612185
-            },
-            "id": 32,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 1103.2179516439453,
-              "y": 1194.1469489980468
-            },
-            "id": 27,
-            "rotate": 0
-          },
-          {
-            "translate": {
-              "x": 1557.5455388560547,
-              "y": 3.100006101953113
-            },
-            "id": 33,
-            "rotate": 180
-          },
-          {
-            "translate": {
-              "x": 1351.0499434439453,
-              "y": 1121.4667444980469
-            },
-            "id": 30,
-            "rotate": 0
-          }
-        ]
-      ]
+      "placements": [],
+      "placementsVersion": 2
     },
     {
       "atomType": "Molecule",
@@ -3573,8 +3231,8 @@
       "allAtoms": [
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0217,
+          "y": 0.1316,
           "uniqueID": 1747526064423,
           "name": "Geometry",
           "options": []
@@ -3723,57 +3381,11 @@
               "ioValues": [
                 {
                   "name": "Shape 1",
-                  "ioValue": {
-                    "geometry": "rotate-fuse-extrude-circle-14.65-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-58.5-move-extrude-circle-27-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-3-0-0-58.5-0-90-0",
-                    "tags": [],
-                    "bom": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "dimension": "3D"
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": {
-                    "geometry": "move-extrude-circle-14.5-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-103-0-0--51.5",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
               "unionType": "Fusion"
@@ -3862,57 +3474,11 @@
               "ioValues": [
                 {
                   "name": "Shape 1",
-                  "ioValue": {
-                    "geometry": "move-extrude-circle-27-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-3-0-0-58.5",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": {
-                    "geometry": "extrude-circle-14.65-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-58.5",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
               "unionType": "Fusion"
@@ -4251,84 +3817,15 @@
               "ioValues": [
                 {
                   "name": "Shape 1",
-                  "ioValue": {
-                    "geometry": "extrude-rectangle-75.5-25-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-32",
-                    "dimension": "3D",
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "tags": [],
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": {
-                    "geometry": "move-rotate-fuse-extrude-circle-15-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-15-move-extrude-circle-11-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-16-0-0-15--90-0-0-13.7-12.5-15",
-                    "tags": [],
-                    "bom": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "dimension": "3D"
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 3",
-                  "ioValue": {
-                    "geometry": "move-extrude-circle-12.5-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-32--18.9-12.5-0",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
               "unionType": "Fusion"
@@ -4482,57 +3979,11 @@
               "ioValues": [
                 {
                   "name": "Shape 1",
-                  "ioValue": {
-                    "geometry": "move-extrude-circle-11-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-16-0-0-15",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": {
-                    "geometry": "extrude-circle-15-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-15",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
               "unionType": "Fusion"
@@ -4863,8 +4314,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0217,
+              "y": 0.1316,
               "uniqueID": 1747530932394,
               "name": "Geometry",
               "options": []
@@ -5137,8 +4588,8 @@
               "allAtoms": [
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0217,
+                  "y": 0.1316,
                   "uniqueID": 1747533287443,
                   "name": "Geometry",
                   "options": []
@@ -5424,6 +4875,16 @@
               "ap2ID": 1747532163111
             },
             {
+              "ap2Name": "geometry",
+              "ap1ID": 1747533287209,
+              "ap2ID": 1747533383040
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": 1747533287209,
+              "ap2ID": 1747533385543
+            },
+            {
               "ap2Name": "Shape 5",
               "ap1ID": 1747533383040,
               "ap2ID": 1747532163111
@@ -5442,16 +4903,6 @@
               "ap2Name": "geometry",
               "ap1ID": 1747533616662,
               "ap2ID": 1747532186595
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": 1747533287209,
-              "ap2ID": 1747533383040
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": 1747533287209,
-              "ap2ID": 1747533385543
             }
           ],
           "fileTypeVersion": 1
@@ -5599,6 +5050,11 @@
         },
         {
           "ap2Name": "geometry",
+          "ap1ID": 1747526103315,
+          "ap2ID": 1747526489551
+        },
+        {
+          "ap2Name": "geometry",
           "ap1ID": 1747526489551,
           "ap2ID": 1747526537823
         },
@@ -5609,6 +5065,11 @@
         },
         {
           "ap2Name": "geometry",
+          "ap1ID": 1747526748773,
+          "ap2ID": 1747527471213
+        },
+        {
+          "ap2Name": "geometry",
           "ap1ID": 1747527471213,
           "ap2ID": 1747527475276
         },
@@ -5616,6 +5077,11 @@
           "ap2Name": "Shape 2",
           "ap1ID": 1747527475276,
           "ap2ID": 1747531490959
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": 1747530932088,
+          "ap2ID": 1747531363410
         },
         {
           "ap2Name": "geometry",
@@ -5633,32 +5099,38 @@
           "ap2ID": 1747533214726
         },
         {
-          "ap2Name": "geometry",
-          "ap1ID": 1747531490959,
-          "ap2ID": 1747531477349
-        },
-        {
           "ap2Name": "number or geometry",
           "ap1ID": 1747531490959,
           "ap2ID": 1747526064725
         },
         {
           "ap2Name": "geometry",
-          "ap1ID": 1747526103315,
-          "ap2ID": 1747526489551
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": 1747526748773,
-          "ap2ID": 1747527471213
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": 1747530932088,
-          "ap2ID": 1747531363410
+          "ap1ID": 1747531490959,
+          "ap2ID": 1747531477349
         }
       ],
       "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.5,
+      "y": 0.9,
+      "uniqueID": "id-1459",
+      "name": "Fabrication",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "FinishedDesign",
+          "x": 0.08,
+          "y": 0.5,
+          "uniqueID": "id-1461",
+          "name": "Finished Design"
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1,
+      "isFabrication": true,
+      "chains": []
     }
   ],
   "allConnectors": [
@@ -5673,9 +5145,19 @@
       "ap2ID": 1727737741448
     },
     {
+      "ap2Name": "Shape 4",
+      "ap1ID": 1726852191202,
+      "ap2ID": 1730757127964
+    },
+    {
       "ap2Name": "Shape 3",
       "ap1ID": 1727215013003,
       "ap2ID": 1730757127964
+    },
+    {
+      "ap2Name": "Shape 7",
+      "ap1ID": 1727736219741,
+      "ap2ID": 1727736399623
     },
     {
       "ap2Name": "geometry",
@@ -5691,6 +5173,11 @@
       "ap2Name": "Ring Diameter",
       "ap1ID": 1727737717536,
       "ap2ID": 1727737741448
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": 1727737741448,
+      "ap2ID": 1730757127964
     },
     {
       "ap2Name": "Slat Thickness",
@@ -5723,29 +5210,14 @@
       "ap2ID": 1744996521833
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": 1744996521833,
-      "ap2ID": 1730758212492
-    },
-    {
-      "ap2Name": "Shape 4",
-      "ap1ID": 1726852191202,
-      "ap2ID": 1730757127964
-    },
-    {
-      "ap2Name": "Shape 7",
-      "ap1ID": 1727736219741,
-      "ap2ID": 1727736399623
-    },
-    {
       "ap2Name": "Shape 8",
       "ap1ID": 1732300612349,
       "ap2ID": 1727736399623
     },
     {
-      "ap2Name": "Shape 1",
-      "ap1ID": 1727737741448,
-      "ap2ID": 1730757127964
+      "ap2Name": "geometry",
+      "ap1ID": 1744996521833,
+      "ap2ID": 1730758212492
     },
     {
       "ap2Name": "number or geometry",
