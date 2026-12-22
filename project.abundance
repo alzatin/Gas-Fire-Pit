@@ -388,8 +388,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1995,
-      "y": 0.4929,
+      "x": 0.2092,
+      "y": 0.4792,
       "uniqueID": 1727736219741,
       "name": "Top",
       "ioValues": [
@@ -578,8 +578,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.4,
-      "y": 0.4,
+      "x": 0.3779,
+      "y": 0.5682,
       "uniqueID": 1727736399623,
       "ioValues": [
         {
@@ -610,8 +610,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2976,
-      "y": 0.2909,
+      "x": 0.2895,
+      "y": 0.2841,
       "uniqueID": 1727737741448,
       "name": "Sides",
       "ioValues": [
@@ -2564,7 +2564,7 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.2092,
+      "x": 0.206,
       "y": 0.8147,
       "uniqueID": 1732300612349,
       "name": "Fire-Pit-Ring",
